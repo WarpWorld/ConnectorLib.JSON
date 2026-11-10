@@ -17,7 +17,7 @@ namespace ConnectorLib.JSON.Tests;
 [TestClass]
 public class PublicApiSurfaceGuardTests
 {
-    private const string ExpectedApiFingerprint = "0715DA6E419D3A1BC79810191901248338F784D146FC28E5674C399F41EB3727";
+    private const string ExpectedApiFingerprint = "FA38A5F39A6F2343A00E6237E2C3CB8376561D26CAD96CAB309CB23AB737FBBD";
 
     [TestMethod]
     public void TestFilesMirrorEveryProductionSourceAndContainMSTestCoverage()

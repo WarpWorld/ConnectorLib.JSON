@@ -13,8 +13,17 @@ namespace ConnectorLib.JSON;
 [SuppressMessage("ReSharper", "InconsistentNaming")]
 public class VersionResponse : SimpleJSONResponse
 {
-    /// <summary>The message from the client (if any).</summary>
+    /// <summary>The version number of the game mod.</summary>
     public VersionNumber version;
+
+    /// <summary>The codename of the game mod, if available.</summary>
+    public string? codename;
+
+    /// <summary>The team responsible for the game mod, if available.</summary>
+    public string? team;
+
+    /// <summary>The source commit of the game mod, if available.</summary>
+    public string? commit;
 
     /// <summary>Creates a new instance of the <see cref="VersionResponse"/> class.</summary>
     /// <param name="version">The version number of the game mod.</param>
